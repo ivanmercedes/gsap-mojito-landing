@@ -1,13 +1,14 @@
 import gsap from "gsap";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import Navbar from "./components/Navbar";
 
 gsap.registerEffect(ScrollTrigger, SplitText);
 
 function App() {
   return (
-    <>
-      <h1 className="text-3xl text-red-500">hola</h1>
-    </>
+    <main>
+      <Navbar />
+    </main>
   );
 }
 
