@@ -1,8 +1,9 @@
 import gsap from "gsap";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import About from "./components/About";
+import CockTails from "./components/Cocktails";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
-import CockTails from "./components/Cocktails";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -12,6 +13,7 @@ function App() {
       <Navbar />
       <Hero />
       <CockTails />
+      <About />
     </main>
   );
 }
