@@ -5,6 +5,7 @@ import CockTails from "./components/Cocktails";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Art from "./components/Art";
+import Menu from "./components/Menu";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -16,6 +17,7 @@ function App() {
       <CockTails />
       <About />
       <Art />
+      <Menu />
     </main>
   );
 }
